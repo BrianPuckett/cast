@@ -1,3 +1,111 @@
+# One GitHub at a Time: Connecting the Dots on the Open Web
+
+*November 29, 2026 — FanVault.Live / Dotland*
+
+Today we published a small experiment that connects several projects we've been working on: [FanVault.Live](https://fanvault.live/), [Dotland](https://fanvaultlive.github.io/), GitHub, Markdown, and Dave Winer's new Markdown browser, BonBon. Nothing particularly complicated. In fact, that's the point.  Could we take a proprietary conversation, obtain the consent of both parties and publish as sourcew of truth to open web protocols.   I am adding the ability for fans to win rewards from artist that entitle them to live anonymous conversation by live text, voice or real-time video.  Called backstage for our purposes image I output record of blue reward; text file to  open web after all parties consent.  This fictional example of a text conversation from FanVault's **Backstage**, where artists and fans can connect through collectible rewards and live experiences.
+
+- **[View the HTML conversation](https://fanvaultlive.github.io/dirtree-demo-001/)** — A standalone webpage, published through GitHub Pages.
+- **[Read the Markdown conversation](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/conversation.md)** — The same story as an ordinary `.md` file.
+- **[Explore the GitHub repository](https://github.com/FanVaultLive/dirtree-demo-001)** — Including the accompanying provenance record.
+
+The conversation is fictional. We're demonstrating the publishing workflow, not claiming to have captured or published a real private fan conversation.
+
+But here's what makes it interesting: the publication carries a separate structured record describing its origin, participants, and verification status.
+
+That brings us to our next DOT.
+
+## DirTree is provenance
+
+We've been exploring a project called **DirTree**, at [dirtr.ee](https://dirtr.ee/), with a simple mission: help people create, own, and share collections of information while preserving their documented origins.
+
+Consider this distinction:
+
+**Git can tell us that a document changed on Tuesday.**
+
+**A provenance record can tell us why it changed, who supplied the new information, what evidence supports the correction, and what has actually been verified.**
+
+A claim doesn't become a fact simply because somebody recorded it.
+
+That's an important distinction for musicians, recordings, publishing credits, creative works, and the growing amount of material created or edited with AI.
+
+DirTree is still experimental. We're exploring how to build provenance around existing open standards rather than inventing yet another proprietary publishing system.
+
+**GitHub is the engine. DirTree is the provenance.**
+
+## Try our Markdown uploader
+
+We also have a separate experiment that makes publishing Markdown even easier.
+
+**[Try the Dotland Markdown Publisher — Upload a .md File](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)**
+
+Create a simple text document, save it with a `.md` extension, upload it, and receive a web address you can share.
+
+No fancy publishing software required.
+
+We've also been experimenting with distributing approved Markdown stories through RSS, so readers can discover new publications in feed readers.
+
+Markdown is ordinary text with simple formatting conventions. It is readable by humans, AI systems, and a growing family of publishing tools.
+
+## Dave Winer, BonBon, and the Markdown web
+
+Much of the inspiration for our experiments comes from [Dave Winer](https://scripting.com/), whose work on RSS, OPML, outlining, and open-web publishing has influenced the web for decades.
+
+Dave's [BonBon project](https://github.com/scripting/BonBon) is especially interesting.
+
+BonBon is a browser for Markdown documents. Instead of requiring every page to be a conventional HTML website, it lets people browse a web made from linked `.md` files.
+
+You can [try BonBon in your browser](https://demo.bonbonweb.org/).
+
+Dave also published a wonderfully simple [Hello World tutorial](https://github.com/scripting/BonBon/blob/main/docs/helloworld.md) explaining how to publish a Markdown document using a GitHub Gist and view it in BonBon.
+
+His [AI handoff guide for BonBon](https://github.com/scripting/BonBon/blob/main/docs/bonbonSkillFromClaude.md) is another fascinating experiment: documentation written by one AI assistant to help other AI assistants understand the software.
+
+We're discovering that Markdown, GitHub, OPML, RSS, BonBon, and AI already provide much of the infrastructure we need.
+
+Our job is to connect the dots.
+
+## Explore our other Dotland experiments
+
+We've been documenting our open-web explorations here:
+
+- **[FanVaultLive on GitHub Pages](https://fanvaultlive.github.io/)** — Our open-web workshop and publishing home.
+- **[Dotland Experiment 001](https://fanvaultlive.github.io/dotland/experiment-001/)** — An early experiment in portable, independently published Cards.
+- **[FanVaultLive GitHub organization](https://github.com/FanVaultLive)** — Our public repositories and experiments.
+- **[Backstage Conversation Demo](https://fanvaultlive.github.io/dirtree-demo-001/)** — Today's Markdown-to-HTML publishing demonstration.
+- **[FeedLand](https://feedland.com/)** — Another part of the open-web ecosystem we're exploring for RSS distribution.
+
+And at [FanVault.Live](https://fanvault.live/), we're continuing to develop ways for musicians and fans to connect through collectible Cards, Drops, and personal experiences.
+
+## One GitHub at a time
+
+Imagine a musician publishing stories, recordings, credits, interviews, and fan experiences in their own GitHub repository.
+
+Those publications could be linked from a personal website, read in BonBon, organized through OPML, announced by RSS, and understood by AI.
+
+Most importantly, they could carry provenance: documented information about where they came from and how they changed.
+
+The musician wouldn't need to surrender their work to a single publishing platform.
+
+We have a lot more to learn, particularly about permissions, verification, and the relationship between creative work and the evidence supporting it.
+
+But today's little demonstration was a meaningful step.
+
+**One conversation. One Markdown file. One GitHub repository. One provenance record.**
+
+And one more little DOT connected.
+
+Our philosophy remains simple:
+
+**NO FREAKING WALLED GARDENS.**
+
+**ONE GITHUB AT A TIME.**
+
+**GROW YOUR OWN WEB.**
+
+— *The Dotland Crew* 🌳⚓
+
+
+
 Looking for a few artists that want to build a direct to fan channel using game dynamics of FanVault.Live.   I am working on new release that lets fans that win rewards to connect directly to artist via live chat, voice or real-time video under the artist control.  This is free service and lookling for few indie artists or bands that would take a moment and test the software by emailing me at puckettbrian@gmail.com and I will send the direct link to demo the next release of https://FanVault.Live
 
 11/28/26  I have one last task assigning host to backstage before I can prepare to update production.  Today, we created a screen-name instead of using a shorted email address.  That is why all ids in Fanvault show as UNKNOWN CREATOR.   I pushed off screen names as a missed step.  So just getting to it now as I need it because in backstage you can assign by screen name a 'host' that has rights and you as artist can toggle rights on an off as far as opening backstage and redeem rewards.    In using the software I realize that its the connection not the reward.  Some creators may want to not redeem the rewards so the fan can continue to use backstage until that reward is redeemed.  I am excited about linking fans to artist directly using backstage.   I also have some idea about how the conversation can continue after on the open web.
