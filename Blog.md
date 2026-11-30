@@ -1,3 +1,222 @@
+# One GitHub at a Time: Our Little Dot Gets a Home on the Open Web
+
+*November 29, 2026 — FanVault.Live / Dotland*
+
+**YAHOOOOO! We connected another DOT today!**
+
+And this time, you can actually see it working.
+
+We've been experimenting with a simple idea: What if musicians, artists, and fans could publish their creative work in open formats, preserve its documented origins, and take it wherever they wanted?
+
+No complicated publishing platform. No proprietary document format. No walled garden.
+
+Just a few ordinary files and some technologies that already exist.
+
+Today we published our first little demonstration.
+
+**[SEE THE LIVE HTML DEMONSTRATION](https://fanvaultlive.github.io/dirtree-demo-001/)**
+
+## One conversation. Two ways to read it.
+
+Our experiment begins with a fictional text conversation inspired by [FanVault.Live Backstage](https://fanvault.live/), where artists and fans can connect through interactive experiences and rewards.
+
+We created a simple conversation document and published it through GitHub.
+
+Here's the interesting part: **the same publication is available as both a conventional HTML webpage and a Markdown document.**
+
+### Version 1: HTML — the familiar web
+
+[Open our Backstage conversation as a standalone webpage](https://fanvaultlive.github.io/dirtree-demo-001/).
+
+It's a normal website. Open it in Chrome, Safari, Edge, or another browser.
+
+The HTML page is published using GitHub Pages.
+
+### Version 2: Markdown — the emerging Markdown web
+
+[Open the same conversation as Markdown on GitHub](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/conversation.md).
+
+Or go directly to the [raw Markdown source](https://raw.githubusercontent.com/FanVaultLive/dirtree-demo-001/main/conversation.md).
+
+That raw URL is particularly useful because you can paste it into [BonBon](https://demo.bonbonweb.org/), Dave Winer's browser for Markdown documents.
+
+Try it!
+
+1. Open [BonBon's browser demo](https://demo.bonbonweb.org/).
+2. Copy our [raw Markdown URL](https://raw.githubusercontent.com/FanVaultLive/dirtree-demo-001/main/conversation.md).
+3. Paste it into BonBon's address bar.
+
+Now you're reading the same conversation through a different kind of web browser.
+
+**One story. Two publishing formats. Multiple ways to read it.**
+
+And we didn't have to build a new publishing engine.
+
+## Look inside the GitHub repository
+
+Here's the complete public experiment:
+
+**[FanVaultLive / dirtree-demo-001](https://github.com/FanVaultLive/dirtree-demo-001)**
+
+You'll find four useful files:
+
+- [conversation.md](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/conversation.md) — The Markdown conversation.
+- [index.html](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/index.html) — The standalone webpage.
+- [provenance.json](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/provenance.json) — A structured record describing the example's origin and evidence status.
+- [README.md](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/README.md) — An explanation of the experiment.
+
+The conversation is fictional, and the provenance record says so. No real fan conversation was recorded or published for this demonstration.
+
+That's important, because it brings us to the project we're calling **DirTree**.
+
+## DirTree is provenance
+
+We recently registered the domain **dirtr.ee** for a project exploring provenance on the independent web.
+
+The domain is registered, but the official DirTree website and identity services are not yet launched.
+
+Here's the distinction we're exploring:
+
+**Git can tell us that a document changed on Tuesday.**
+
+**A provenance record can explain who supplied new information, why it changed, what evidence supports the change, and whether anybody has verified it.**
+
+That difference matters.
+
+Imagine a musician publishing a recording, an interview, or a collection of photographs. Years later, somebody updates a contributor credit.
+
+A file history tells us the credit changed.
+
+A provenance record can document the reason, the source of the correction, and the evidence behind it.
+
+Of course, recording a claim doesn't automatically make it true. A responsible provenance system must distinguish assertions from verified information.
+
+That's the mission we're exploring with DirTree.
+
+**GitHub is the engine. DirTree is the provenance.**
+
+## Want to publish your own Markdown file?
+
+You can follow Dave Winer's wonderfully simple instructions:
+
+**[BonBon: Hello World with GitHub Gist](https://github.com/scripting/BonBon/blob/main/docs/helloworld.md)**
+
+Dave explains how to create a Markdown file, save it as a GitHub Gist, obtain its raw URL, and open it in BonBon.
+
+For a quick experiment, you don't even need to create a full GitHub repository.
+
+You can also explore the [BonBon GitHub project](https://github.com/scripting/BonBon) and its [AI-written help document](https://github.com/scripting/BonBon/blob/main/docs/bonbonSkillFromClaude.md).
+
+That last document is particularly interesting. Dave asked Claude to write instructions for other AI assistants explaining how to help people use BonBon.
+
+Documentation written by AI for AI—and understandable by humans.
+
+Now there's another DOT!
+
+## Upload a .md file without learning GitHub
+
+We've also built an experimental Markdown uploader.
+
+**[Try our Markdown Publisher Lab](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)**
+
+The idea is simple:
+
+Write a Markdown document, upload it, and get back a shareable URL.
+
+No website builder required.
+
+It's an experimental service, not a permanent publishing guarantee. But we've already used it to explore Markdown publishing and distribution.
+
+You can also visit our broader open-web workshop:
+
+**[FanVaultLive on GitHub Pages](https://fanvaultlive.github.io/)**
+
+## Other little DOTS we've connected
+
+Our experiments didn't begin today. We've been exploring how open standards can work together:
+
+**[Dotland Experiment 001](https://fanvaultlive.github.io/dotland/experiment-001/)** — Early work on portable Cards and collections.
+
+**[FanVaultLive GitHub organization](https://github.com/FanVaultLive)** — Public repositories and experiments.
+
+**[Today's Backstage HTML demonstration](https://fanvaultlive.github.io/dirtree-demo-001/)** — Our latest working publication.
+
+**[Dave Winer's Scripting News](https://scripting.com/)** — Years of work on the open web, RSS, OPML, and publishing.
+
+**[BonBon browser demo](https://demo.bonbonweb.org/)** — Explore the Markdown web.
+
+**[FeedLand](https://feedland.com/)** — Read and discover RSS feeds.
+
+**[RSS.chat](https://rss.chat/)** — An experiment in conversations and publishing around RSS.
+
+And, of course, **[FanVault.Live](https://fanvault.live/)**, where our interest in artists, music, collectible Cards, and fan experiences began.
+
+## What about RSS and OPML?
+
+We're not trying to reinvent either one.
+
+RSS already gives readers a way to subscribe to updates. OPML provides a portable format for organizing outlines and collections.
+
+We've been experimenting with an approval-based RSS publishing workflow called **Dotland Express**, including distribution into FeedLand.
+
+Our goal is to publish once and make the resulting work discoverable through compatible readers, feeds, and directories.
+
+A musician might maintain their own GitHub repository containing songs, credits, interviews, Markdown articles, and provenance records.
+
+Those same files could be organized through OPML, announced through RSS, read through BonBon, and discovered by AI.
+
+All without requiring the musician to surrender ownership of the underlying publication.
+
+## One GitHub at a time
+
+Today's experiment is small, intentionally.
+
+We didn't launch a new social network.
+
+We didn't create another database of musicians.
+
+We didn't invent a new document format.
+
+We published a fictional conversation in Markdown, generated an HTML version, attached a provenance record, and made the files available through GitHub.
+
+The HTML publication is live.
+
+The Markdown document can be read independently.
+
+The provenance record travels alongside them.
+
+Our next experiments will explore real, consented creative content, independent AI interpretation, and portable artist-owned collections.
+
+We've also decided to give DirTree its own independent GitHub home rather than make it dependent on FanVault's organization.
+
+That's an important part of the philosophy.
+
+**A creator's work should be able to survive the platform that helped create it.**
+
+And that's where we keep coming back to one simple idea:
+
+> We don't need to build another engine. We need to build a provenance system that runs on an engine that already exists.
+
+Thanks to the people building open tools and standards, there's already plenty to work with.
+
+We're just connecting the dots.
+
+**NO FREAKING WALLED GARDENS.**
+
+**GITHUB IS THE ENGINE. DIRTREE IS PROVENANCE.**
+
+**ONE GITHUB AT A TIME.**
+
+**GROW YOUR OWN WEB!**
+
+— *The Dotland Crew* 🌳⚓
+
+---
+
+*Start exploring: [HTML Demo](https://fanvaultlive.github.io/dirtree-demo-001/) · [Markdown Source](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/conversation.md) · [Provenance Record](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/provenance.json) · [Markdown Uploader](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/) · [BonBon](https://demo.bonbonweb.org/)*
+
+version  2  
+
 # One GitHub at a Time: Connecting the Dots on the Open Web
 
 *November 29, 2026 — FanVault.Live / Dotland*
