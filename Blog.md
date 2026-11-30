@@ -1,3 +1,9 @@
+If anyone that reads my blog would like to try the next version of FanVault.Live with backstage send me an email and I will send you the url to join.
+
+Very powerful  but works very well  Can start to see how all the pieces fit together.  Really nice to see others coming forward  What does this mean.  You could output a deck of cards to github ID and publish  and then how does that push to rsschat?
+
+
+
 # One GitHub at a Time: Our Little Dot Gets a Home on the Open Web
 
 *November 29, 2026 — FanVault.Live / Dotland*
