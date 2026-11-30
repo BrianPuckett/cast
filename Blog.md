@@ -2,8 +2,6 @@
 
 *November 29, 2026 — FanVault.Live / Dotland*
 
-**YAHOOOOO! We connected another DOT today!**
-
 And this time, you can actually see it working.
 
 We've been experimenting with a simple idea: What if musicians, artists, and fans could publish their creative work in open formats, preserve its documented origins, and take it wherever they wanted?
@@ -66,34 +64,6 @@ You'll find four useful files:
 - [README.md](https://github.com/FanVaultLive/dirtree-demo-001/blob/main/README.md) — An explanation of the experiment.
 
 The conversation is fictional, and the provenance record says so. No real fan conversation was recorded or published for this demonstration.
-
-That's important, because it brings us to the project we're calling **DirTree**.
-
-## DirTree is provenance
-
-We recently registered the domain **dirtr.ee** for a project exploring provenance on the independent web.
-
-The domain is registered, but the official DirTree website and identity services are not yet launched.
-
-Here's the distinction we're exploring:
-
-**Git can tell us that a document changed on Tuesday.**
-
-**A provenance record can explain who supplied new information, why it changed, what evidence supports the change, and whether anybody has verified it.**
-
-That difference matters.
-
-Imagine a musician publishing a recording, an interview, or a collection of photographs. Years later, somebody updates a contributor credit.
-
-A file history tells us the credit changed.
-
-A provenance record can document the reason, the source of the correction, and the evidence behind it.
-
-Of course, recording a claim doesn't automatically make it true. A responsible provenance system must distinguish assertions from verified information.
-
-That's the mission we're exploring with DirTree.
-
-**GitHub is the engine. DirTree is the provenance.**
 
 ## Want to publish your own Markdown file?
 
@@ -169,47 +139,7 @@ All without requiring the musician to surrender ownership of the underlying publ
 
 ## One GitHub at a time
 
-Today's experiment is small, intentionally.
-
-We didn't launch a new social network.
-
-We didn't create another database of musicians.
-
-We didn't invent a new document format.
-
-We published a fictional conversation in Markdown, generated an HTML version, attached a provenance record, and made the files available through GitHub.
-
-The HTML publication is live.
-
-The Markdown document can be read independently.
-
-The provenance record travels alongside them.
-
-Our next experiments will explore real, consented creative content, independent AI interpretation, and portable artist-owned collections.
-
-We've also decided to give DirTree its own independent GitHub home rather than make it dependent on FanVault's organization.
-
-That's an important part of the philosophy.
-
 **A creator's work should be able to survive the platform that helped create it.**
-
-And that's where we keep coming back to one simple idea:
-
-> We don't need to build another engine. We need to build a provenance system that runs on an engine that already exists.
-
-Thanks to the people building open tools and standards, there's already plenty to work with.
-
-We're just connecting the dots.
-
-**NO FREAKING WALLED GARDENS.**
-
-**GITHUB IS THE ENGINE. DIRTREE IS PROVENANCE.**
-
-**ONE GITHUB AT A TIME.**
-
-**GROW YOUR OWN WEB!**
-
-— *The Dotland Crew* 🌳⚓
 
 ---
 
