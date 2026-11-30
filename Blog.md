@@ -1,4 +1,8 @@
-If anyone that reads my blog would like to try the next version of FanVault.Live with backstage send me an email and I will send you the url to join.
+(Youtube FanVault Backstage) Demo (https://youtu.be/84n3sqwsoVQ)
+
+If anyone that reads my blog would like to try the next version of FanVault.Live with backstage send me an email and I will send you the url to join.   Backstage ties FanVault's 3 tier reward system of blue, red and gold to a communication module that allows artist and fan to connect via Backstage.  I think its pretty cool and I tried to build in features for both the fan and artist.
+
+I have it running on my development platform which people can try by emailing me puckettbrian@gmail.com and I will send the link to join.
 
 Very powerful  but works very well  Can start to see how all the pieces fit together.  Really nice to see others coming forward  What does this mean.  You could output a deck of cards to github ID and publish  and then how does that push to rsschat?
 
