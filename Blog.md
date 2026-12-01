@@ -1,3 +1,25 @@
+One of the best things you learn when deploying an application is how to learn github.  It truely is a marvelous piece of engineering.  And, in a nutshell when you combine it with AI and Markdown as text layer with open web protocols of rss, opml you have **an unchained network** effect.   When you write with a pencil you the process of formulating what you want to write with process of thinking how yiou want it to appear is fluid.  Nowadays machines have taken over and seperated us from what should be a more natural and in my opinion more enjoyable exercise.   Why am I mentioning this is because with open web hae opportunity to de-couple text from presentation.
+
+**Markdown**
+
+I just love github. This was written in .md in github.  Sure I have to copy and paste it if I want to publish to wp, fb, IG whatever
+
+**Self publishing**
+
+**AI assist**
+
+
+
+Github gives you two ways to publish
+
+**Version Control**
+
+ but what is github is by its very nature a publishing system with version tracking at its kernal.   For someone that is interested in collectables and adding to rss formats that would broadcast collectibles as just another asset class Github verification system allows someone to embed version control into a provenance record.
+
+
+
+**11/30/36**
+
 (Youtube FanVault Backstage) Demo (https://youtu.be/84n3sqwsoVQ)
 
 If anyone that reads my blog would like to try the next version of FanVault.Live with backstage send me an email and I will send you the url to join.   Backstage ties FanVault's 3 tier reward system of blue, red and gold to a communication module that allows artist and fan to connect via Backstage.  I think its pretty cool and I tried to build in features for both the fan and artist.
