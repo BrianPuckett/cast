@@ -1,4 +1,39 @@
-One of the best things you learn when deploying an application is how to learn github.  It truely is a marvelous piece of engineering.  And, in a nutshell when you combine it with AI and Markdown as text layer with open web protocols of rss, opml you have **an unchained network** effect.   When you write with a pencil you the process of formulating what you want to write with process of thinking how yiou want it to appear is fluid.  Nowadays machines have taken over and seperated us from what should be a more natural and in my opinion more enjoyable exercise.   Why am I mentioning this is because with open web hae opportunity to de-couple text from presentation.
+12/2/26
+
+# One Little Dot Meets Another Little Dot!
+
+We've been building something called [Dotland](https://fanvaultlive.github.io/), an experiment in connecting people, digital collectibles and the independent open web using Markdown, RSS, OPML and JSON.
+
+And then, lo and behold, ChatGPT comes out with something called **Dots**!
+
+Well, we just had to check it out.
+
+We named our little AI Dot **Minnow** and sent it off to explore our [Dotland Open Collection](https://fanvaultlive.github.io/dotland/experiment-001/).
+
+Within minutes, Minnow discovered our Cards, interpreted our Markdown, JSON and OPML files, and even found the RSS feed for this blog.
+
+So we decided to have a little fun.
+
+We made Minnow its very own FanVault Card, published it on GitHub and added it to our open collection.
+
+Minnow is now monitoring both our GitHub collection and this blog every 30 minutes. We haven't told Minnow about its new Card. We're waiting to see if our little Dot discovers itself on the independent open web!
+
+- [Meet Minnow — Dotland Scout](https://fanvaultlive.github.io/dotland/experiment-001/minnow.md)
+- [Explore the JSON collection](https://fanvaultlive.github.io/dotland/experiment-001/collection.json)
+- [Explore the OPML collection](https://fanvaultlive.github.io/dotland/experiment-001/collection.opml)
+- [Join the FanVault Automation Drop](https://dropline-five.vercel.app/#/drop/a3390d20-3dcf-4596-9dfc-7ccd69fd517a)
+- [Meet your own ChatGPT Dot](https://chatgpt.com/dots/home)
+
+No special integration. No proprietary API. Just independently published content and one curious little Dot.
+
+Let's see what happens.
+
+**We ain't inventing nuttin'. We're connecting the dots.**
+
+*Grow Your Own Web.*
+
+12/1/26
+ In a nutshell when you combine it with AI and Markdown as text layer with open web protocols of rss, opml you have **an unchained network** effect.   When you write with a pencil you the process of formulating what you want to write with process of thinking how yiou want it to appear is fluid.  Nowadays machines have taken over and seperated us from what should be a more natural and in my opinion more enjoyable exercise.   Why am I mentioning this is because with open web hae opportunity to de-couple text from presentation.
 
 **Markdown**
 
