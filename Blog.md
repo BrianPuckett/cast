@@ -1,3 +1,10 @@
+12/3/26
+
+Its weird to write a blog post about a blog post but if you follow the link and go to the bottom of the .md file you will be able to read my blog in reverse order.  That's an interesting concept like sort.  But that is not while we are here.   Wow  its only been bit over a month and now I am getting ready to release backstage where musicians and fans can connect based on game reward dynamics.   Musicians get the email address of the person that subscribes and can build a relationship one fan at a time.
+
+FanVault is a proprietary system but that does not mean it can not use and adhere to open web concepts and protocols.   FanVault lets anyone create a deck of cards assign rarity and connect to winners via live chat, voice or real-time video.   This unique experiences could be shared via open web pushes to rss chat server where fans could comment and follow.  Further FanVault 
+
+
 12/2/26
 
 # One Little Dot Meets Another Little Dot!
