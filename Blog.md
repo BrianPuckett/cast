@@ -163,7 +163,7 @@ Now there's another DOT!
 
 We've also built an experimental Markdown uploader.
 
-**[Try our Markdown Publisher Lab](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)**
+**[Try our er Lab](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)**
 
 The idea is simple:
 
@@ -171,7 +171,7 @@ Write a Markdown document, upload it, and get back a shareable URL.
 
 No website builder required.
 
-It's an experimental service, not a permanent publishing guarantee. But we've already used it to explore Markdown publishing and distribution.
+It's an experimental service, not a permanent publishing guarantee. But we've already used it to explore ing and distribution.
 
 You can also visit our broader open-web workshop:
 
@@ -261,7 +261,7 @@ DirTree is still experimental. We're exploring how to build provenance around ex
 
 We also have a separate experiment that makes publishing Markdown even easier.
 
-**[Try the Dotland Markdown Publisher — Upload a .md File](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)**
+**[Try the Dotland er — Upload a .md File](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)**
 
 Create a simple text document, save it with a `.md` extension, upload it, and receive a web address you can share.
 
@@ -336,8 +336,6 @@ Looking for a few artists that want to build a direct to fan channel using game 
 11/28/26  I have one last task assigning host to backstage before I can prepare to update production.  Today, we created a screen-name instead of using a shorted email address.  That is why all ids in Fanvault show as UNKNOWN CREATOR.   I pushed off screen names as a missed step.  So just getting to it now as I need it because in backstage you can assign by screen name a 'host' that has rights and you as artist can toggle rights on an off as far as opening backstage and redeem rewards.    In using the software I realize that its the connection not the reward.  Some creators may want to not redeem the rewards so the fan can continue to use backstage until that reward is redeemed.  I am excited about linking fans to artist directly using backstage.   I also have some idea about how the conversation can continue after on the open web.
 
 This release should install the full backstage package, end-to-end  there is one feature we are going to do as direct follow-up and that is a small editable office hours so artist can let fans known when they plan being online in the backstage.
-
-
 
 
 
@@ -451,14 +449,15 @@ I've been following [Dave Winer's work on BonBon](https://demo.bonbonweb.org/), 
 
 So I have been thinking I want to use .md for card text in next release so I wrote a little loader to handle .md.  The second part I made available for anyone that wants to create a url from .md document and try it in bon bon or share the public url.  
 
-**[Markdown Publish Lab](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)** where you can upload a `.md` file, preview it, click Publish, and get a public link to share. No elaborate publishing system required.  And I put a link to load it in Bon Bon so people can try a demo of Dave's Bon Bon browser.
+**[ Lab](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)** where you can upload a `.md` file, preview it, click Publish, and get a public link to share. No elaborate publishing system required.  And I put a link to load it in Bon Bon so people can try a demo of Dave's Bon Bon browser.
 
 
 
 
 And that spectacular Blue–Gold–Red pack? At the stated probabilities, that exact order has a probability of just 0.075% — about 1 in 1,333 packs!
 
-<img width="600" height="800" alt="112026_02" src="https://github.com/user-attachments/assets/e8119381-0a94-4dfa-ad49-2c6f597b1625" />
+<img width="800" height="1200" alt="112026_02" src="https://github.com/user-attachments/assets/934d8b0a-e6d0-4e29-a81c-fb8c13bf3823" />
+
 
 
 ## Connecting the Dots: An Open Web Experiment
