@@ -1,3 +1,35 @@
+12/4/26  STATUS
+
+From Dave's interview with Jeff Jarvis and Leo Laponte <sp> [video] (https://x.com/jeffjarvis/status/2128248571480752529)
+
+Podcasting  Its an RSS feed (opml output) with mp3 attachement.  so txt and video with mp4  so what is text format?  opml out put
+
+When I hear about Dave's excitement about AI and how his innate spirit is one of wonder and optimism it excites me as my building of fanvault was by happenchance.  But, when you peel it back AI is a discovery and publishing engine that you can use with github and open web to take moments and share them with fans and families.
+
+I think Dave is wrong about writing   but if you write whether by dictating voice and whether it is displayed as written or placed as introduction as start of AI prompt.  See lot of this   so the voice calls are a podcast.
+
+.md  seperates out presentation from text.   plus client has no say in editing updating.
+
+web of collectibles    I am trying to build a web of collectibles where provenance is carried through and optional
+
+AI loves .md    it does at 34:40
+
+Dave  "bundles of writing"  my zip
+
+Obsidian
+
+Common Mark
+
+Creator and Fan url is both index.html and index.md   that the key
+
+Jeff Javis   be AI agnostic  need to feed the beast  talks aboout how publishers are against AI and missing opportunity
+
+Its having everything at fingertips would youn knwow aht to do with it?
+
+
+o
+
+
 12/3/26
 
 Its weird to write a blog post about a blog post but if you follow the link and go to the bottom of [this.md file] (https://github.com/BrianPuckett/cast/blob/main/Blog.md) you will be able to read my blog from beginning.  That's an interesting concept sort of like sort.  
