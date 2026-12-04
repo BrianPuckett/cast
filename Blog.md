@@ -1,4 +1,4 @@
-12/4/26  STATUS
+12/4/26  STATUS DRAFT 
 
 From Dave's interview with Jeff Jarvis and Leo Laponte <sp> [video] (https://x.com/jeffjarvis/status/2128248571480752529)
 
