@@ -1,5 +1,30 @@
 12/5/26
 
+I really don't want to push the development release to production.  So I have been avoiding it.   I already ran a test of pushing a 'drop' join link to demo.rss.chat.   Now I thought what if I could with the consent of all parties save and record whatever transpired in backstage whether it be text voice or video and provence it, save it to a url, share it over the open web and let artist that hosted the session output as a zip file that they could install on a github repository and publish it.
+
+This is a unfinished version but it essentially allows you to;
+1) demo a example of a album "Live Liner Notes" by running index.html inside a zip file.
+2) Extract and load the content in github respostory
+3) Edit and update with image loading with copy and paste
+4) Use github actions to edit in .md and publish in html as well as update the zip with any changes.
+
+I really don't want to push the Backstage development release into production prematurely, so I've been avoiding it while experimenting with the open web. I've already successfully tested pushing a FanVault Drop JOIN link to demo.rss.chat.  As I get ready to release [Backstage] (https://fanvaultlive.github.io/live-liner-notes/backstage/index.html) 
+
+Now, what if, with the consent of all parties, we could record whatever transpired Backstage — whether text, voice or video — establish its provenance, publish it to a shareable URL and distribute it over the open web? The artist who hosted the session could also export the experience as a ZIP file, publish it through their own GitHub repository and retain control of their content 
+
+This is an unfinished proof of concept called **Live Liner Notes**, packaged as a Smart Bundle. It essentially allows you to:
+
+1. Download and experience an example of an album's Live Liner Notes offline by extracting the ZIP file and opening `index.html`.
+2. Upload the content to your own GitHub repository and establish an independent publishing website.
+3. Edit and update the content using Markdown (.md), including adding images through copy and paste.
+4. Use GitHub Actions to automatically regenerate the HTML website and downloadable ZIP file whenever Markdown content is updated.
+5. Make the content accessible through Markdown, HTML, JSON, RSS and OPML.
+6. Maintain a provenance manifest to verify the integrity of published files.
+7. Connect independently published content back to FanVault.Live through Drop JOIN links.
+
+The larger idea is to give artist-to-fan experiences a life beyond FanVault itself — allowing artists and fans to share, follow and build upon those experiences through the open web.  Kind of an **Open Fandom** thing.
+
+
 I really enjoyed the podcast of Dave Winer http://scripting.com/ and Leo Laporte https://leo.fm/ and Jeff Jarvis https://jeffjarvis.com/.   It really pulled a lot of things together for me about Dave's ideas about how one can really have a 'web of just about anything -- his current focus is on web of text where its detached from presentation based on Markdown (.md)
 
 Some of the things I did not know and learned . . . 
