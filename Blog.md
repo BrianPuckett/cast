@@ -16,7 +16,7 @@ This is an unfinished proof of concept called [**Live Liner Notes**](https://fan
 
 The larger idea is to give artist-to-fan experiences a life beyond FanVault itself — allowing artists and fans to share, follow and build upon those experiences through the open web.  Kind of an **Open Fandom** thing.
 
-
+If you want to see what a Markdown looks like I have a little uploader that allows you to PREVIEW a .md file and then upload it for a url that you can share.   Its the first step in uploading .md t fanvault.live   You can try it here [Markdown Lab](https://markdown-publish-lab-preview-b80eovykz-brianpucketts-projects.vercel.app/)
 
 
 Some of the things I did not know and learned . . . 
