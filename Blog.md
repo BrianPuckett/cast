@@ -13,23 +13,23 @@ Some of the things I did not know and learned . . .
 
 I have been putting off pushing Backstage to production.  There is one last thing I want to do before is start and this post is one piece of that.  The other piece was I played with idea of bundle of things by creating a zip file that could act like a template for a musician that want to create a Live Liner Notes for an album of song release.
 
-You can review it [here](https://fanvaultlive.github.io/live-liner-notes/) [here](https://github.com/FanVaultLive/live-liner-notes)  What it does
+You can review it [here](https://fanvaultlive.github.io/live-liner-notes/) and [here](https://github.com/FanVaultLive/live-liner-notes)  What it does
 
 - **Live Liner Notes** — an interactive, evolving digital companion to a musician's album, EP or individual song.
 - **Smart Bundle** — a self-contained, portable collection of content, media, publishing tools and structured data.
 - **Markdown (.md)** — simple, human-readable and AI-friendly content creation.
-
 - **HTML/CSS** — automatically generated, visually attractive, mobile-friendly websites.
 - **GitHub** — free public repositories, version history and content management.
 - **GitHub Actions** — automatically regenerates the website and downloadable bundle whenever content is updated.
 - **GitHub Pages** — free website hosting under the artist's own publishing address.
 - **ZIP Distribution** — downloadable, standalone experience that can be viewed offline, customized and republished.
 - **DirTree** — navigable directory of published content in Markdown, HTML and JSON.
-- **RSS** — subscriptions to artist news, releases, announcements and new content.
+- **RSS** — subscriptions to artist news, releases, announcements and new content. (Rss.chat integration vr2)
+- **RSS.chat** — open-web conversations, comments and fan participation.
 - **OPML** — portable outlines and collections for discovery and distribution.
 - **JSON** — structured, machine-readable data for applications and AI agents.
 - **Provenance** — SHA-256 digital fingerprints for verifying file integrity.
-- **RSS.chat** — open-web conversations, comments and fan participation.
+- 
 - **FeedLand** — RSS discovery, subscriptions and distribution.
 - **BonBon** — alternative open-web Markdown viewing experience.
 - **Open Web Toolkit** — resources, editors, publishing instructions and open-web learning tools.
@@ -46,16 +46,6 @@ You can review it [here](https://fanvaultlive.github.io/live-liner-notes/) [here
 
 - **CommonMark** — open Markdown standard for cross-platform compatibility (V2).
 - **Obsidian** — optional local writing and content-management environment.
-
-
-- **Multimedia** — audio playback, photographs, artwork, video and embedded links.
-- **Album Documentation** — lyrics, song credits, production notes and stories behind the music.
-- **Meet the Artist** — biographies, interviews, influences and personal stories.
-- **Digital Collectibles** — trading cards, artwork, memorabilia and collectible editions.
-- **FanVault.Live Integration** — direct JOIN DROP links connecting artist-owned content to interactive fandom experiences.
-- **Game Dynamics** — collectible cards, rarity-based rewards and fan engagement.
-- **Backstage** — direct artist-to-fan communication through live chat, voice and video.
-- **Backstage Replay** — consent-based publication of artist-to-fan encounters for others to enjoy (future integration).
 
 - SUPPORTS
 - 
