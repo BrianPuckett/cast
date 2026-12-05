@@ -4,12 +4,6 @@ I really enjoyed the podcast [video](https://x.com/jeffjarvis/status/21282485714
 
 I really don't want to push the development release to production.  So I have been avoiding it.   I already ran a test of pushing a 'drop' join link to demo.rss.chat.   Now I thought what if I could with the consent of all parties save and record whatever transpired in [Backstage] (https://fanvaultlive.github.io/live-liner-notes/backstage/index.html) and save it to a url, share it over the open web and let artist that hosted the session output as a zip file that they could install on a github repository and publish it.  Like this [**Live Liner Notes**](https://fanvaultlive.github.io/live-liner-notes/)
 
-This is a unfinished version but it essentially allows you to;
-1) demo a example of a album "Live Liner Notes" by running index.html inside a zip file.
-2) Extract and load the content in github respostory
-3) Edit and update with image loading with copy and paste
-4) Use github actions to edit in .md and publish in html as well as update the zip with any changes.
-
 This is an unfinished proof of concept called [**Live Liner Notes**](https://fanvaultlive.github.io/live-liner-notes/), packaged as a Smart Bundle. It essentially allows you to:
 
 1. Download and experience an example of an album's Live Liner Notes offline by extracting the ZIP file and opening `index.html`.
