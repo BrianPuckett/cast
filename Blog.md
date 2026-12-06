@@ -1,3 +1,19 @@
+12/6/26
+
+I think this is a good read for anyone interested in AI. https://www.noemamag.com/intellectual-debt-after-generative-ai/   I knew of Ward Cunningham and wiki leaks but I did not know of all his accomplishments.   
+
+I see where Alanis Morrisette (https://www.yahoo.com/entertainment/celebrity/articles/social-media-slams-alanis-morissette-133025612.htm) got a lot of grief for using Chatgpt to seek advise in dealing with her children (and even sharing the answer with her children).  How clueless, everyone screamed.  Don't let chat write your email but until I read the article above I did not fully grasp the 'deficit' concept and how I might have completely succumbed to it resently in number or ways are areas of my life!.  My grown daughters and poor suffering wife would smile and agree.
+
+As a contrarian that has complete blind spit to own intellectual deficits I would digress from that shared opinion as follows:
+
+1. Yes I think the "knowledge" AI imparts is superficial in sense that unknown how well truly understand concepts especially if crutuch of AI is always there.  Meaning you never have to, for example explain, to another human and be able to articulate answers to questions.
+2. But is the actually learning that occurs when interaction with AI different than any other teacher?  And if AI, if you will allow, is the perfect teacher shouldn't naturally it should flow that your baseline knowledge base will improve measurable more when using AI as a teacher?  How does that affect the deficit?  Sure you might 'pretend' to be able to espouse on esoteric subject but without AI maybe you didn't ever realize there as an entire subject area you were clueless about.  Sure you deificit is increase but isn't your baseline higher too?
+3. I am just starting to puzzle throught fact that if as human emotions are 'shared' with AI what is the impact on the individual and society?   If emotions are finite and you give them to non-human that depriving another human those same emotions seems like a signicant loss all the way 'round.  But, that is a lot of ifs.
+4. They used to say the same thing about spell check.   It will make you dumb to spelling. (And, you can read I don't use it).
+
+What's been your experiences.  Is this something you even think about  
+
+
 12/5/26
 
 I really enjoyed the podcast [video](https://x.com/jeffjarvis/status/2128248571480752529) of Dave Winer http://scripting.com/ and Leo Laporte https://leo.fm/ and Jeff Jarvis https://jeffjarvis.com/.   It really pulled a lot of things together for me about Dave's ideas about how one can really have a 'web of just about anything -- his current focus is on web of text where its detached from presentation based on Markdown (.md)
