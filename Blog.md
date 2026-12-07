@@ -1,3 +1,8 @@
+12/7/26
+
+Last night I was able to push to production the fan to artist communication channel for FanVault. It went pretty good.  At first I got way off track and claude started over engineering but was able to get things stabilized and all seems to be running.  I had to give up a lot but huge relief to get this release out.   Be interesting to see reaction. I see they are having the [NAMM Show](https://en.wikipedia.org/wiki/NAMM_Show) in L.A.  Won't it be cool to go out there and talk feeds and how open web podcasting would allow them to end run spotify that I assume everyone hates anyway.  It's the last week of January and my daughter just moved there.  Might be time to visit.   I have the video running and just need to add recording to show how it would work.   Also thought of new user case  
+
+
 12/6/26
 
 8:40   pushing Backstage to production.   Thank you, Captain. I think we've learned something important about managing AI engineers. Claude is a very capable engineer, but we need to give him a destination, boundaries and a clearly defined stopping point. (says Chatgpt)
