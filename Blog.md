@@ -1,5 +1,7 @@
 12/6/26
 
+8:40   pushing Backstage to production.   Thank you, Captain. I think we've learned something important about managing AI engineers. Claude is a very capable engineer, but we need to give him a destination, boundaries and a clearly defined stopping point. (says Chatgpt)
+
 I think this is a good read for anyone interested in AI. https://www.noemamag.com/intellectual-debt-after-generative-ai/   I knew of Ward Cunningham and wiki leaks but I did not know of all his accomplishments.   
 
 I see where Alanis Morrisette (https://www.yahoo.com/entertainment/celebrity/articles/social-media-slams-alanis-morissette-133025612.htm) got a lot of grief for using Chatgpt to seek advise in dealing with her children (and even sharing the answer with her children).  How clueless, everyone screamed.  Don't let chat write your email but until I read the article above I did not fully grasp the 'deficit' concept and how I might have completely succumbed to it resently in number or ways are areas of my life!.  My grown daughters and poor suffering wife would smile and agree.
