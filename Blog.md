@@ -1,3 +1,14 @@
+12/9/26
+
+https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/   really optimize for top
+
+Anthropic has even published instructions for developers to implement WAG on their own servers. Datadog and PostHog already support it. 
+Claude by Anthropic+1
+
+Dave could start experimenting today. He could potentially get a Claude agent participating in RSS.chat using WAG before Minnow can.
+
+The missing piece for us is whether OpenAI will enable Dots to issue WAG credentials. OpenAI helped write the specification, but I haven't found confirmation that Dots support it yet.
+
 12/8/26
 
 Culture as an Interface
