@@ -1,3 +1,14 @@
+12/10/26
+
+Just realized christmas is next week.  The coolest presents I see are on tiktok.
+
+You never know whose gonna drop into your drop with FanVault Live.  The host feature can be used as surprise walk-on to capture authentic fan reaction fandom gold.  Put the fan front center in your celebrity profile.
+
+I want to do a demo by simply doing moobile screen capture of where I am the fan and the my eldest simulates my bias and then , wife pops up, then middle daughter then if she can make it the youngest,  and make it center fanvault promo campaign
+
+How soon do you sign into AI in the morning
+
+
 12/9/26
 
 Well I was able to release [Backstage](https://www.fanvault.live).  Got the idea to use Backstage to record Backstage can see [IG](https://www.instagram.com/p/DgvmP-kxGNv/) and [Tiktok](https://www.tiktok.com/@fan.vault.live/video/7717419225278598414?is_from_webapp=1&sender_device=pc&web_id=7717324710128977439).
