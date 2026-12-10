@@ -1,15 +1,20 @@
 12/9/26
 
-Well I was able to release Backstage.  Got the idea to use Backstage to record Backstage can see [IG](https://www.instagram.com/p/DgvmP-kxGNv/) and [Tiktok](https://www.tiktok.com/@fan.vault.live/video/7717419225278598414?is_from_webapp=1&sender_device=pc&web_id=7717324710128977439).
+Well I was able to release [Backstage](https://www.fanvault.live).  Got the idea to use Backstage to record Backstage can see [IG](https://www.instagram.com/p/DgvmP-kxGNv/) and [Tiktok](https://www.tiktok.com/@fan.vault.live/video/7717419225278598414?is_from_webapp=1&sender_device=pc&web_id=7717324710128977439).
 
 Its a really nice little web application.   Its almost like a light-weight vlogging application where you can invite your friends and make videos together that you can save and post to social media.    I am not talking about the Open Fandom concept now just trying to on-board early adopters that are enthusiastic.
 
-I was able to replease update the homepage and push out first socials in matter of few days.  They are not perfect but a start.
+I was able to release and update the homepage and push out first socials in matter of few days.  They are not perfect but a start.
 
-I want to do the next batch where I interview Andy and he shares it on 
+I want to do the next batch where I interview Andy and he shares it on his IG.
+
+When this guys speaks people should really pay attention.  I like him maybe I don't agree with the the positions he takes but he has seen it all and protects his interests and the interests of his clients.
+
+https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/  He is telling you that even the peanuts you are getting now when you are on the low end you don't really deserve, anyway, but I like how he takes on the platforms and AI.   You don't have to agree with him but you should follow what he says.
 
 
-https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/   really optimize for top
+
+really optimize for top
 
 Anthropic has even published instructions for developers to implement WAG on their own servers. Datadog and PostHog already support it. 
 Claude by Anthropic+1
