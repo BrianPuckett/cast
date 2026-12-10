@@ -1,5 +1,14 @@
 12/9/26
 
+Well I was able to release Backstage.  Got the idea to use Backstage to record Backstage can see [IG](https://www.instagram.com/p/DgvmP-kxGNv/) and [Tiktok](https://www.tiktok.com/@fan.vault.live/video/7717419225278598414?is_from_webapp=1&sender_device=pc&web_id=7717324710128977439).
+
+Its a really nice little web application.   Its almost like a light-weight vlogging application where you can invite your friends and make videos together that you can save and post to social media.    I am not talking about the Open Fandom concept now just trying to on-board early adopters that are enthusiastic.
+
+I was able to replease update the homepage and push out first socials in matter of few days.  They are not perfect but a start.
+
+I want to do the next batch where I interview Andy and he shares it on 
+
+
 https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/   really optimize for top
 
 Anthropic has even published instructions for developers to implement WAG on their own servers. Datadog and PostHog already support it. 
