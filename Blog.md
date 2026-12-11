@@ -1,6 +1,17 @@
+12/11/26
+
+These past eight months have been one of the most creative periods of my life.  I like to paint and [sculpt](https://www.tiktok.com/@giveitupforhim).  I am not good at it, but I enjoy it.   I also like to write.  Again, not good but enjoy it.  I like to visualize something in my mind no matter how opaque and then see if I can bring it to life.  Hold it in my hands.  See it.  Its never what you envisioned.  Sometimes the satisfaction of seeing, or holding, or using something you built, and it exceeds your expectations, is very rewarding.  That is how I feel about FanVault.Live
+
+Music industry is just getting more fragmented.  The power of the platform is increasing.  Now there are literally hundreds of millions song files out there and it's growing and AI threatens to add even more.   The payout whether its a stream of Bee or 
+Beethoven is pretty much the same.  You get x number per stream.  The firehose does NOT distinguish quality.  That is what  UMG ceo is getting at.  They want that to change.
+
+Are all streams the same?
+
+
+
 12/10/26
 
-Just realized christmas is next week.  The coolest presents I see are on tiktok.
+Just reali seechristmas is next week.  The coolest presents I see are on tiktok.
 
 You never know whose gonna drop into your drop with FanVault Live.  The host feature can be used as surprise walk-on to capture authentic fan reaction fandom gold.  Put the fan front center in your celebrity profile.
 
