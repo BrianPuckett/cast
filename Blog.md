@@ -2,6 +2,8 @@
 
 There is one piece of the Dave Winer puzzle
 
+need to undertand persistance in design of room management
+
 Gonna just go for it
 Lonely being single founder
 
