@@ -1,4 +1,20 @@
+12/12/26
+
+There is one piece of the Dave Winer puzzle
+
+Gonna just go for it
+Lonely being single founder
+
+No one wants you open source your tainted, corp your AI slop
+
+Understnad that manifesto
+
+Write to Allen Shell
+
+
 12/11/26
+
+Now there is Claude Duet 
 
 These past eight months have been one of the most creative periods of my life.  I like to paint and [sculpt](https://www.tiktok.com/@giveitupforhim).  I am not good at it, but I enjoy it.   I also like to write.  Again, not good but enjoy it.  I like to visualize something in my mind no matter how opaque and then see if I can bring it to life.  Hold it in my hands.  See it.  Its never what you envisioned.  Sometimes the satisfaction of seeing, or holding, or using something you built, and it exceeds your expectations, is very rewarding.  That is how I feel about FanVault.Live
 
