@@ -1,6 +1,9 @@
 12/12/26
 
-There is one piece of the Dave Winer puzzle
+
+
+
+There is one piece of the Dave Winer Bon Bon puzzle that I have never heard Dave to fully articulate and that is how do Bon Bon users discover .md content from others?    I   I heard Jay Rosen ask Dave that question in their recent podcast with Leo Laporte.
 
 need to undertand persistance in design of room management
 
@@ -9,7 +12,9 @@ Lonely being single founder
 
 No one wants you open source your tainted, corp your AI slop
 
-Understnad that manifesto
+Understnad that manifesto -- what is and isn't 
+
+Open Fandom
 
 Write to Allen Shell
 
