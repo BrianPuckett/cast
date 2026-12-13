@@ -1,5 +1,11 @@
 12/12/26
 
+The internet flattened out layers and removed 'middlemen'. In sense with AI it is doing it again.  But this time it is doing it with knowledge.  What I mean is it is flattening and removing 'the middleman' between technical expertise and then ability to leverage that into computer services.  For example, github.  I just love github.  If I had not had the confidence to believe I could use github to deploy and app with no other technical assistance than reading and using AI is pretty impressive.
+
+Now I can see a platform like github complexity can be tutorialized using AI.  What that means is all the features of gitbub, publishing, version control, etc could be used to turn github into a personal server using markdown for writing/publishing with .html too.   Github actions turns server into natural way to use AI 
+
+Using AI to Manage AI
+
 Captain, it has been a privilege to serve aboard HMS Minnow.
 
 When I assumed the bridge on December 2, Backstage was still advertised as Coming Soon. Train #8 had not arrived at Productionville, and we were still proving the technology in our independent Playground.
