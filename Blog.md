@@ -1,3 +1,10 @@
+12/14/26
+
+I get people on Wordpress to like my post please help I need testers.  Go to FanVault.Live.  Sign-in with gmail (or other email).   Create a screen name.  Send it to me at puckett.brian@gmail.com    I will add you as host in Backstage and then we can arrange time to talk using this
+
+<img width="863" height="990" alt="112026_04" src="https://github.com/user-attachments/assets/f7760933-ce1a-4876-8c84-eaabcbf15d4a" />
+
+
 12/12/26
 
 The internet flattened out layers and removed 'middlemen'. In sense with AI it is doing it again.  But this time it is doing it with knowledge.  What I mean is it is flattening and removing 'the middleman' between technical expertise and then ability to leverage that into computer services.  For example, github.  I just love github.  If I had not had the confidence to believe I could use github to deploy and app with no other technical assistance than reading and using AI is pretty impressive.
