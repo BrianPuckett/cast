@@ -1,3 +1,9 @@
+12/16/26
+
+Smartbundles is an idea I got when Dave Winer used the term when talking to Jeff Jarvis and Leo Laporte about the [Markdown web] (https://twit.tv/shows/intelligent-machines/episodes/899).  Dave did not really get chance to elucidate but I transposed it to mean bundling things together that work together like markdown and ai.   I did a mashup where I create a Fan and a Musician and then use AI and .md to find and follow each other using rss and things like rssamp.  Its pretty cool.  The publishing works so if you know how to use github you can publish yourn playlist and friends can follow using rss.
+
+Here is the [repository]: https://github.com/FanVaultLive/live-playlists. Here you can see what I have been listening and how the prompts have helped me find new music [Live-Playlists](https://fanvaultlive.github.io/live-playlists)
+
 12/14/26
 
 I get people on Wordpress to like my post please help I need testers.  Go to FanVault.Live.  Sign-in with gmail (or other email).   Create a screen name.  Send it to me at puckett.brian@gmail.com    I will add you as host in Backstage and then we can arrange time to talk using this
