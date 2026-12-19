@@ -5,12 +5,15 @@ by Bruce Springsteen.  I could not agree more with this sentiment [IG](https://w
 
 # I've been playing with my little music player. 
 
-I run out and find musicians and save results to discoveries file.  Then I move them to playlist.  When I do that smartbundle goes through and pulls out sound files and cleans it up and adds the new playlist under myplayer where I can stream or follow links to sound files.    My goal was to see if it could fulfill my need to find new artist by various genre.  The third run was to find some comtemporary raggae musicians.  I am surprised at wealth of sound files whether old radio shows, podcasts, youtube videos, bootlegs whatever its there.    I found [Clinton Fearon] (https://omny.fm/shows/kexp-live-performances-podcast/clinton-fearon)  and 
-and The New Album From [Ky-Mani Marley](https://hearthis.at/k8bdngt4/karens-roots-toots-reggae-show-on-wwwtraxfmorg-13th-sept-2026/)   This Week Karen Featured an Exclusive Preview of The New Album From Ky-Mani Marley - "Love & Energy", (Released in 28th August 2026).
-Plus Reggae/Lovers/Roots & Contemporary Reggae Trax From Chosen Few, Dennis Brown, Creation Rebel, Jonah Little, Harry Toddler , Jah Vinci, The Expanders, Tasha T, Lutan Fyah, Kabaka Pyramid x Pressure Busspipe & ft Peter Tosh, Bounty Killer, Soul Revivers ft Sandra Cross, Khalia ft Queen Omega, Asha D x Artikal Band, Joseph Cotton x Jah Menenites & More
-#originalpirates #reggae #reggaemusic #loversrockreggae #ContemporaryReggae #rootsreggae
+I run the query to find musicians and save results to discoveries file.  Then I move them to playlist.  When I do that [smartbundle] (https://fanvaultlive.github.io/live-playlists) goes through and pulls out sound files and cleans it up and adds the new playlist under myplayer where I can stream or follow links to sound the sound files.
+
+My goal was to see I could find new artist by various genre.  The third run was to find some comtemporary raggae musicians.  I am surprised at wealth of old radio shows, podcasts, youtube videos, bootlegs whatever its all out there and ready for more to be added vbia rss.xml and opml collection.     I am enjoying both [Clinton Fearon] (https://omny.fm/shows/kexp-live-performances-podcast/clinton-fearon)  and The New Album From [Ky-Mani Marley](https://hearthis.at/k8bdngt4/karens-roots-toots-reggae-show-on-wwwtraxfmorg-13th-sept-2026/)   You can listen to the entire show. This Week Karen Featured an Exclusive Preview of The New Album From Ky-Mani Marley - "Love & Energy", (Released in 28th August 2026).
+
+*Plus Reggae/Lovers/Roots & Contemporary Reggae Trax From Chosen Few, Dennis Brown, Creation Rebel, Jonah Little, Harry Toddler , Jah Vinci, The Expanders, Tasha T, Lutan Fyah, Kabaka Pyramid x Pressure Busspipe & ft Peter Tosh, Bounty Killer, Soul Revivers ft Sandra Cross, Khalia ft Queen Omega, Asha D x Artikal Band, Joseph Cotton x Jah Menenites & More*
+
+#originalpirates #reggae #reggaemusic #loversrockreggaecmporaryReggae #rootsreggae
 Karen's Roots & Toots Reggae Show Every Sunday From 9AM UK Time
-Listen Live Here Via The Trax FM Player: chat.traxfm.org/player/index.html
+Listen Live Here Via The [Trax FM Player:] (chat.traxfm.org/player/index.html)
 
 
 
