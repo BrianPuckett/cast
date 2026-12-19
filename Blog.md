@@ -1,3 +1,10 @@
+12/19/26
+**Creativity is Independent of Time**
+
+by Bruce Springsteen.  I could not agree more.   I am elderly and disabled and AI has allowed an explosive amount of creativity in 2026 that I did not anticipate.  I wonder what 2027 will bring. 
+
+[IG](https://www.instagram.com/p/DfHtO8bnGXq/)
+
 12/16/26
 
 Smartbundles is an idea I got when Dave Winer used the term when talking to Jeff Jarvis and Leo Laporte about the [Markdown web] (https://twit.tv/shows/intelligent-machines/episodes/899).  Dave did not really get chance to elucidate but I transposed it to mean bundling things together that work together like markdown and ai.   I did a mashup where I create a Fan and a Musician and then use AI and .md to find and follow each other using rss and things like rssamp.  Its pretty cool.  The publishing works so if you know how to use github you can publish yourn playlist and friends can follow using rss.
