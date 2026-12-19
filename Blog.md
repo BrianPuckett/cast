@@ -1,4 +1,11 @@
 12/19/26
+
+I've been waiting for Dave Winer to get Feedland running again so I can look at API and use it and rsschat to connect musicians to fans. The cool thing is under Dave's light-weight interchangeable components I can proceed and use rss and opml without waiting for Dave.  Livewise I am looking at using MKE Markdown browser as FVL editor.  I picked it because it supports copy/paste inmage files into editor which I prefer for FVL for simplicity.
+
+Right now I have couple smaller things to clean up in Backstage.   I have to corral my daughters to go on Backstage so I can screen capture the recording to do advertising on youtube and tiktok.  I will be with them next week.
+
+After the editor. The I want to use rss to FOLLOW to get away from email.  I thought I'd do it in releases but now I am thinking that backstage was its out component but I can do one development in test area and just deploy to production then start over for next feature which is my plan on moving forward.
+
 **Creativity is Independent of Time**
 
 by Bruce Springsteen.  I could not agree more with this sentiment [IG](https://www.instagram.com/p/DfHtO8bnGXq/)   I am elderly and disabled and AI has allowed an explosive amount of creativity in 2026 that I did not anticipate.  I wonder what 2027 will bring. 
