@@ -3,7 +3,16 @@
 
 by Bruce Springsteen.  I could not agree more.   I am elderly and disabled and AI has allowed an explosive amount of creativity in 2026 that I did not anticipate.  I wonder what 2027 will bring. 
 
-[IG](https://www.instagram.com/p/DfHtO8bnGXq/)
+[IG](https://www.instagram.com/p/DfHtO8bnGXq/) 
+
+I've been playing with my little music player.  I run out and find musicians and save results to discoveries file.  Then I move them to playlist.  When I do that smartbundle goes through and pulls out sound files and cleans it up and adds the new playlist under myplayer where I can stream or follow links to sond files.   I went pretty indepth on raggae looking for more recent artist and found [Clinton Fearon] (https://omny.fm/shows/kexp-live-performances-podcast/clinton-fearon)  and 
+and The New Album From [Ky-Mani Marley](https://hearthis.at/k8bdngt4/karens-roots-toots-reggae-show-on-wwwtraxfmorg-13th-sept-2026/)   This Week Karen Featured an Exclusive Preview of The New Album From Ky-Mani Marley - "Love & Energy", (Released in 28th August 2026).
+Plus Reggae/Lovers/Roots & Contemporary Reggae Trax From Chosen Few, Dennis Brown, Creation Rebel, Jonah Little, Harry Toddler , Jah Vinci, The Expanders, Tasha T, Lutan Fyah, Kabaka Pyramid x Pressure Busspipe & ft Peter Tosh, Bounty Killer, Soul Revivers ft Sandra Cross, Khalia ft Queen Omega, Asha D x Artikal Band, Joseph Cotton x Jah Menenites & More
+#originalpirates #reggae #reggaemusic #loversrockreggae #ContemporaryReggae #rootsreggae
+Karen's Roots & Toots Reggae Show Every Sunday From 9AM UK Time
+Listen Live Here Via The Trax FM Player: chat.traxfm.org/player/index.html
+
+
 
 12/16/26
 
