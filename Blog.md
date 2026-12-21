@@ -1,10 +1,12 @@
 12/19/26
 
-I've been waiting for Dave Winer to get Feedland running again so I can look at API and use it and rsschat to connect musicians to fans. The cool thing is under Dave's light-weight interchangeable components I can proceed and use rss and opml without waiting for Dave.  Livewise I am looking at using MKE Markdown browser as FVL editor.  I picked it because it supports copy/paste inmage files into editor which I prefer for FVL for simplicity.
+I've been waiting for [Dave Winer](https:scripting.com) to get [Feedland](https://feedland.org) running again so I can look at API and use it and rsschat to connect musicians to fans. The cool thing is under Dave's light-weight interchangeable components I can proceed and use rss and opml without waiting for Dave.  Livewise I am looking at using [MDX Markdown Editor](https://mdxeditor.dev/) as FVL editor.  I picked it because it supports copy/paste inmage files into editor which I prefer for FVL for simplicity.
 
-Right now I have couple smaller things to clean up in Backstage.   I have to corral my daughters to go on Backstage so I can screen capture the recording to do advertising on youtube and tiktok.  I will be with them next week.
+I read today that Feedland.com is back online!  He had a great post today where things really finally clicked for me. It's a subscription of lists not just people to follow.
 
-After the editor. The I want to use rss to FOLLOW to get away from email.  I thought I'd do it in releases but now I am thinking that backstage was its out component but I can do one development in test area and just deploy to production then start over for next feature which is my plan on moving forward.
+Dave also recently cited a UI by [Manton Reese](https://www.manton.org/2026/12/19/rolling-out-a-new-page.html) which I stole.  As I have been learning I haven't gotten to css with claude but it's time.  Here is what will be working toward 
+<img width="800" height="400" alt="Open Fandom Network Homepage" src="https://github.com/user-attachments/assets/539bd2cd-c28f-403a-a215-a2b3f083c69e" />
+
 
 **Creativity is Independent of Time**
 
