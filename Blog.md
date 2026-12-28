@@ -2,6 +2,14 @@
 
 I've been waiting for [Dave Winer](https:scripting.com) to get [Feedland](https://feedland.org) running again so I can look at API and use it and rsschat to connect musicians to their fans. The cool thing is under Dave's light-weight interchangeable components I can proceed and use rss and opml without waiting for Dave.  Likewise, I am looking at using [MDX Markdown Editor](https://mdxeditor.dev/) as FVL editor.  I picked it because it supports copy/paste of an image right into editor.
 
+1. This is a list
+2. second
+3. third
+   
+
+[Dave's](https:scriting.com)
+
+
 Today Dave post is seminal in two ways feedland is running again. And, I get it now, its the lists in feedland that really makes it powerfull.  It's a subscription of lists not just people to follow.  So musician could use SmartBundle to build their own 'fandoms' and share with people that want to know what their listening to.  The cool thing is a musician can update their fandom list and everyone gets updated.   Fans can follow a musician's fandoms via dynamic OPML reading lists!
 
 Dave also recently cited a UI by [Manton Reese](https://www.manton.org/2026/12/19/rolling-out-a-new-page.html) which I stole.  As I have been learning I haven't gotten to css with claude but it's time.  Here is what will be working toward 
