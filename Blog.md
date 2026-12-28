@@ -8,11 +8,14 @@ This is exactly what I want to do to allow musicians to create dynamic opml list
 
 Unfortunately,  I appear to be having authentication problems logging in to both Feeland.com and wordland.org.
 
-Here are the steps as I tried to recreate the error.
+I followed the [steps at](https://github.com/scripting/feedland2/issues/12)Here are the steps as I tried to recreate the error.
 
 1.  I went to feedland.com
-2.  I was prompted to log-in using Wordpress.com which I did
-3.  My feed
+2.  I was prompted to log-in using Wordpress.com which I did, I thought, successfully
+3.  My feed list appeared, so I thought everything was ok.
+4.  From the drop downlist I choose Choose Tools -- Reading Lists -- Subscribe to reading list
+5.  When asked; I entered the url https://opml.feedland.org/nba.opml
+6.  The 
 
 <img width="736" height="1070" alt="122826_feedland" src="https://github.com/user-attachments/assets/fc776812-2cdc-4f3e-a990-b7747f11c9fe" />
 
