@@ -1,14 +1,26 @@
+12/28/26
+
+I set-up a a chatgpt dot agent I named Minnow to watch when I post to my blog.  Also I educated about my interest in the open web and Dave Winer's efforts in creating a browser that uses Markedown.  This morning it alerted me as follows:
+
+*Barney, Dave opened a FeedLand test today that fits your Open Fandom idea beautifully. I just verified [NBA River](https://nbariver.com/): a curated OPML list becomes a public news page with stories from independent publishers, no reader login required.  Imagine the same thing for a band’s entire fandom. We could test it with your WordPress and Live Playlists feeds before building any reader ourselves. Dave’s invitation and setup [instructions](https://github.com/scripting/feedland2/issues/12). He’s seeking feedback this week.*
+
+This is exactly what I want to do to allow musicians to create dynamic opml list of whom they follow and be able to share them with their fans and fellow musicians.
+
+Unfortunately,  I appear to be having authentication problems logging in to both Feeland.com and wordland.org.
+
+Here are the steps as I tried to recreate the error.
+
+1.  I went to feedland.com
+2.  I was prompted to log-in using Wordpress.com which I did
+3.  My feed
+
+<img width="736" height="1070" alt="122826_feedland" src="https://github.com/user-attachments/assets/fc776812-2cdc-4f3e-a990-b7747f11c9fe" />
+
+
+
 12/19/26
 
 I've been waiting for [Dave Winer](https:scripting.com) to get [Feedland](https://feedland.org) running again so I can look at API and use it and rsschat to connect musicians to their fans. The cool thing is under Dave's light-weight interchangeable components I can proceed and use rss and opml without waiting for Dave.  Likewise, I am looking at using [MDX Markdown Editor](https://mdxeditor.dev/) as FVL editor.  I picked it because it supports copy/paste of an image right into editor.
-
-1. This is a list
-2. second
-3. third
-   
-
-[Dave's](https:scriting.com)
-
 
 Today Dave post is seminal in two ways feedland is running again. And, I get it now, its the lists in feedland that really makes it powerfull.  It's a subscription of lists not just people to follow.  So musician could use SmartBundle to build their own 'fandoms' and share with people that want to know what their listening to.  The cool thing is a musician can update their fandom list and everyone gets updated.   Fans can follow a musician's fandoms via dynamic OPML reading lists!
 
