@@ -2,23 +2,30 @@
 
 I set-up a a chatgpt dot agent I named Minnow to watch when I post to my blog.  Also I educated about my interest in the open web and Dave Winer's efforts in creating a browser that uses Markedown.  This morning it alerted me as follows:
 
-*Barney, Dave opened a FeedLand test today that fits your Open Fandom idea beautifully. I just verified [NBA River](https://nbariver.com/): a curated OPML list becomes a public news page with stories from independent publishers, no reader login required.  Imagine the same thing for a band’s entire fandom. We could test it with your WordPress and Live Playlists feeds before building any reader ourselves. Dave’s invitation and setup [instructions](https://github.com/scripting/feedland2/issues/12). He’s seeking feedback this week.*
+*Dave opened a FeedLand test today that fits your Open Fandom idea beautifully. I just verified [NBA River](https://nbariver.com/): a curated OPML list becomes a public news page with stories from independent publishers, no reader login required.  Imagine the same thing for a band’s entire fandom. We could test it with your WordPress and Live Playlists feeds before building any reader ourselves. Dave’s invitation and setup [instructions](https://github.com/scripting/feedland2/issues/12). He’s seeking feedback this week.*
 
 This is exactly what I want to do to allow musicians to create dynamic opml list of whom they follow and be able to share them with their fans and fellow musicians.
 
 Unfortunately,  I appear to be having authentication problems logging in to both Feeland.com and wordland.org.
 
-I followed the [steps at](https://github.com/scripting/feedland2/issues/12)Here are the steps as I tried to recreate the error.
+I followed the [steps at](https://github.com/scripting/feedland2/issues/12) Here are the steps as I tried to recreate the error.
 
-1.  I went to feedland.com
-2.  I was prompted to log-in using Wordpress.com which I did, I thought, successfully
-3.  My feed list appeared, so I thought everything was ok.
-4.  From the drop downlist I choose Choose Tools -- Reading Lists -- Subscribe to reading list
-5.  When asked; I entered the url https://opml.feedland.org/nba.opml
-6.  The 
+1. My account is puckettbrian@gmail.com
+2.  I went to feedland.com
+3.  I was prompted to log-in using Wordpress.com which I did, I thought, successfully
+4.  My feed list appeared, so I thought everything was ok.
+5.  From the drop downlist I choose Choose Tools -- Reading Lists -- Subscribe to reading list
+6.  When asked; I entered the url https://opml.feedland.org/nba.opml
+7.  It returned *Can't do the thing you want because the accessToken is not valid.*
 
 <img width="736" height="1070" alt="122826_feedland" src="https://github.com/user-attachments/assets/fc776812-2cdc-4f3e-a990-b7747f11c9fe" />
 
+1.  I am using Feedland version: 1.9.13
+2.  Even thought I authenticated  it sit reports SIGN IN HERE   instead of my account
+
+I ran developer tools and appears as shown below that my email authentication did not work.  See below.
+
+<img width="786" height="1082" alt="122826_feedland_error01" src="https://github.com/user-attachments/assets/975d51ed-6e01-4e3c-8896-79d268d5bc10" />
 
 
 12/19/26
